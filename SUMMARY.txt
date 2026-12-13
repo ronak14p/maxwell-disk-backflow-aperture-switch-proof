@@ -1,0 +1,31 @@
+A unique aperture switch in Maxwell disk backflow
+Ronak Patel · Avon Labs
+Preprint · v1.0.0 · 2026-12-13
+
+At radius λ/2 the maximizing angular order changes exactly once as numerical
+aperture increases from 0.8 to 1, from −3 to −2. Both win at the tie.
+The radial direction in each winning helicity and order is simple.
+
+  0.962590285321666655 < switch aperture < 0.962590285321666656
+  0.015161752618986793 < reverse fraction < 0.015161752618986794
+
+The switching aperture depends analytically on x = (πa/λ)² near π²/4.
+Its derivative there is between 0.410 and 0.421. At the tie aperture the
+optimal reverse fraction has a strict local cusp minimum versus radius.
+Between 32.0% and 32.6% of power in order −2, at one unique fraction,
+makes the mean rim flux vanish among maximizing mixtures.
+
+The endpoint papers 10.5281/zenodo.25143776 and 10.5281/zenodo.25145612
+establish different winners and imply at least one intermediate tie.
+The new claims concern uniqueness, location and two-parameter behavior.
+Priority is provisional. Continuation is local with no quantified radius.
+
+Two independent Python programs check the finite inequalities using exact
+arithmetic. Both check 303 intervals and six local enclosures. Each rejects
+12 altered inputs. The Maxwell reduction, spectral arguments and derivative
+estimates are written proofs. See README.md for the offline replay and
+SOURCES.md for the scope of the literature search.
+
+AI assisted with research, derivation, programming, verification and writing.
+A separate AI system independently reviewed the proof and computations.
+This preprint has not undergone journal peer review.

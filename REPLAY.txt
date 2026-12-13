@@ -1,0 +1,31 @@
+AST audit PASS | 4 scripts, no asserts, true division or inexact literals
+Feature forms PASS | wide 10 | pairs 293 | 6 local enclosures | unique switch and cusp
+Power determinants PASS | sectors 9 | intervals 303 | 6 local enclosures | unique switch and cusp
+verify.py
+REJECT gap | coverage
+REJECT empty row | coverage
+REJECT wrong sector | separator
+REJECT tail exposed | separator
+REJECT separator too high | lower bound
+REJECT separator too low | upper bound
+REJECT center high | lower bound
+REJECT center low | upper bound
+REJECT cutoff step high | lower bound
+REJECT cutoff step low | upper bound
+REJECT radius step high | lower bound
+REJECT radius step low | upper bound
+12/12 rejected
+crosscheck.py
+REJECT gap | coverage
+REJECT empty row | format
+REJECT wrong sector | separator
+REJECT tail exposed | separator
+REJECT separator too high | lower bound
+REJECT separator too low | upper bound
+REJECT center high | lower bound
+REJECT center low | upper bound
+REJECT cutoff step high | lower bound
+REJECT cutoff step low | upper bound
+REJECT radius step high | lower bound
+REJECT radius step low | upper bound
+12/12 rejected
